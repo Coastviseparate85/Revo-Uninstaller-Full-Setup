@@ -1,0 +1,26 @@
+{
+  "repo": "revo-uninstaller-full-setup",
+  "product": "Revo Uninstaller Full",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "revo-uninstaller",
+    "revo-uninstaller-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "system-cleanup",
+    "app-removal",
+    "pc-maintenance"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Revo Uninstaller Full Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "revo-uninstaller"
+}
